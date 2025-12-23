@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بحث أحياء | الخلية</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1 class="highlight">بحث أحياء ثاني ثانوي</h1>
+    <p>الخلية: تركيبها ووظائفها</p>
+
+    <!-- زر PDF -->
+    <button class="pdf-btn" onclick="window.print()">تحميل البحث PDF</button>
+</header>
+
+<section class="card main">
+    <h2 class="highlight">أنواع الخلايا</h2>
+    <div class="img-row">
+    <img src="—Pngtree—detailed 3d render of a_21112138.png"
+         alt="خليه بدائيةالنواه">
+         
+    <img src="—Pngtree—an animal cell is a_15500775.png"
+         alt="خليه حقيقية النواة">
+</div>
+
+    <ul>
+        <li>
+            <strong class="highlight">الخلايا بدائية النواة:</strong>
+            خلايا لا تحتوي على نواة حقيقية مثل البكتيريا.
+        </li>
+        <li>
+            <strong class="highlight">الخلايا حقيقية النواة:</strong>
+            خلايا تحتوي على نواة محاطة بغشاء مثل خلايا الإنسان والنبات.
+        </li>
+    </ul>
+</section>
+
+<details class="toggle">
+    <summary class="highlight">المقدمة</summary>
+    <div class="content">
+        <p>
+            تُعد <span class="highlight">الخلية</span> الوحدة الأساسية في بناء
+            الكائنات الحية، حيث تعتمد جميع الكائنات على الخلايا
+            في أداء وظائفها الحيوية.
+        </p>
+    </div>
+</details>
+
+<details class="toggle">
+    <summary class="highlight">ما هي الخلية؟</summary>
+    <div class="content">
+        
+        <p>
+            الخلية هي أصغر وحدة بنائية ووظيفية في الكائن الحي،
+            ولا يمكن رؤية معظم الخلايا إلا باستخدام
+            <span class="highlight">المجهر</span>.
+        </p>
+    </div>
+</details>
+
+<details class="toggle">
+    <summary class="highlight">مكونات الخلية ووظائفها</summary>
+    <div class="content">
+        <ul>
+            <li><span class="highlight">الغشاء البلازمي:</span> يحمي الخلية وينظم مرور المواد.</li>
+            <li><span class="highlight">السيتوبلازم:</span> وسط التفاعلات الحيوية.</li>
+            <li><span class="highlight">النواة:</span> مركز التحكم.</li>
+            <li><span class="highlight">الميتوكوندريا:</span> مصدر الطاقة.</li>
+            <li><span class="highlight">جهاز جولجي:</span> تعديل البروتينات.</li>
+            <li><span class="highlight">الريبوسومات:</span> تصنيع البروتين.</li>
+        </ul>
+    </div>
+</details>
+
+<details class="toggle">
+    <summary class="highlight">أهمية الخلية</summary>
+    <div class="content">
+        <p>
+            تكمن أهمية الخلية في كونها الأساس لجميع الكائنات الحية،
+            وأي خلل فيها قد يؤدي إلى الإصابة بالأمراض.
+        </p>
+    </div>
+</details>
+
+<details class="toggle">
+    <summary class="highlight">الخاتمة</summary>
+    <div class="content">
+        <p>
+            في الختام، تمثل <span class="highlight">الخلية</span>
+            أساس الحياة، ودراستها تساعد على فهم الكائنات الحية
+            والتقدم العلمي.
+        </p>
+    </div>
+</details>
+
+<footer>
+    <p>إعداد الطالب: <strong>ابراهيم محمد رضوان</strong></p>
+    <p>الصف: ثاني ثانوي ج</p>
+</footer>
+<script>
+    window.onbeforeprint = () => {
+        document.querySelectorAll("details").forEach(d => d.open = true);
+    };
+</script>
+
+
+</body>
+</html>
